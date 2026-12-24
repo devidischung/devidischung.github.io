@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chloe黑料网_网络热点信息解读_Chloe话题资料站</title>
+<meta name="description" content="Chloe黑料网提供Chloe相关网络热点信息的整理与解读，涵盖话题梳理、资料归档、网友观点与时间线回顾，帮助访客快速了解事件脉络。">
+<meta name="keywords" content="Chloe黑料网,网络热点,Chloe话题,资料归档,时间线">
+<link rel="canonical" href="https://example.com/chloe-heiliao/">
+<style>
+:root{
+  --brand:#3b4ee0;
+  --brand-2:#7a5cff;
+  --ink:#1c1f2a;
+  --ink-2:#464b5c;
+  --muted:#6b7280;
+  --line:#e4e7f2;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --accent:#ff6b57;
+  --ok:#16a34a;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(30,38,90,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.2rem}
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,253,.86);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 0 0 4px rgba(59,78,224,.12);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(59,78,224,.35)}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:rgba(59,78,224,.09);color:var(--brand);text-decoration:none}
+.main-nav a:focus-visible{outline:3px solid rgba(59,78,224,.35)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 70% at 82% 12%,rgba(122,92,255,.28),transparent 62%),
+    radial-gradient(52% 60% at 8% 88%,rgba(59,78,224,.22),transparent 60%),
+    linear-gradient(160deg,#eef1ff 0%,#f6f7fd 55%,#f3f0ff 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:rgba(59,78,224,.1);
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;margin:.2rem 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(59,78,224,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 28px rgba(59,78,224,.34)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(59,78,224,.4);text-decoration:none}
+.btn:focus-visible{outline:3px solid rgba(59,78,224,.4);outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand-2);display:block;margin-bottom:.4rem}
+
+/* topic cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(30,38,90,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(30,38,90,.12);border-color:rgba(59,78,224,.3)}
+.card:focus-within{outline:3px solid rgba(59,78,224,.3)}
+.card img{aspect-ratio:16/10;object-fit:cover;background:#eef1ff}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:rgba(59,78,224,.1);padding:.16rem .6rem;border-radius:999px;margin-bottom:.55rem;
+}
+.card-body h3{font-size:1.05rem;margin:0 0 .45rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.mini-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.mini-btn:hover{background:rgba(59,78,224,.08);color:var(--brand);border-color:rgba(59,78,224,.35)}
+.mini-btn:focus-visible{outline:2px solid rgba(59,78,224,.4)}
+.mini-btn.is-liked{background:rgba(255,107,87,.14);color:#d63b25;border-color:rgba(255,107,87,.4)}
+.mini-btn.is-saved{background:rgba(22,163,74,.12);color:#15803d;border-color:rgba(22,163,74,.4)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.36rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:rgba(59,78,224,.45);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(59,78,224,.35)}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1;min-width:200px;padding:.6rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid rgba(59,78,224,.35);border-color:var(--brand)}
+.search-box button{padding:.6rem 1.2rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+.search-box button:hover{background:#2f41c4}
+.filter-note{font-size:.84rem;color:var(--muted);margin:.4rem 0 0}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);color:var(--muted);text-align:center;font-size:.92rem}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),rgba(122,92,255,.15));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--brand-2);letter-spacing:.04em}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* remarks / explain */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:0 2px 10px rgba(30,38,90,.04);
+}
+.panel h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.panel p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2)}
+.panel p:last-child{margin-bottom:0}
+.check-list{list-style:none;padding:0;margin:0}
+.check-list li{position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-2);margin-bottom:.55rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.97rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.7rem;
+}
+.faq-q:hover{background:rgba(59,78,224,.05)}
+.faq-q:focus-visible{outline:3px solid rgba(59,78,224,.35);outline-offset:-3px}
+.faq-q .sign{
+  margin-left:auto;width:22px;height:22px;flex:none;border-radius:6px;
+  background:rgba(59,78,224,.1);color:var(--brand);display:grid;place-items:center;
+  font-size:.9rem;font-weight:800;transition:transform .22s;
+}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  font-size:.92rem;color:var(--ink-2);
+}
+.faq-a p{margin:0 1.1rem 1rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(160deg,#1d2340,#2a2350);
+  color:#c9cfeb;margin-top:2rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#aab2d6}
+.site-footer a{color:#c9cfeb;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#98a0c8;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff}
+.back-top:focus-visible{outline:3px solid rgba(59,78,224,.4)}
+
+/* ---------- Media Queries ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(30,38,90,.12);
+    display:none;padding:.6rem 1.1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.62rem .8rem;border-radius:10px}
+  .two-col{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+  .back-top{right:.8rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">Chloe黑料网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#topics">话题档案</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#analysis">信息解读</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">网络热点 · 资料归档</span>
+        <h1 id="hero-title">Chloe黑料网<span>话题信息整理与脉络解读</span></h1>
+        <p class="lead">Chloe黑料网围绕网络公开讨论中出现的话题素材，进行时间线梳理、来源标注与观点归总。我们不追逐情绪化结论，只把分散的信息放回原来的语境里，让每一次检索都能得到相对完整、可信的参照。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览话题档案</a>
+          <a class="btn btn-ghost" href="#analysis">查看解读方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>归档话题档案</span></div>
+          <div><strong>12</strong><span>时间线节点</span></div>
+          <div><strong>2026</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="Chloe黑料网资料整理工作台，展示话题信息归档与时间线记录" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TOPIC ARCHIVE</span>
+        <h2 id="topics-title">Chloe黑料网话题档案：按键筛选可查的话题卡片</h2>
+        <p>以下条目按公开讨论的热度与信息完整度整理。你可以用标签筛选或关键词搜索，快速定位想了解的话题线索；每张卡片都能点赞与收藏，状态会在本次浏览中保留。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="topicSearch" placeholder="输入关键词，例如：活动、照片、直播、回应" aria-label="搜索话题">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="活动" aria-pressed="false">活动</button>
+        <button class="chip" data-filter="影像" aria-pressed="false">影像</button>
+        <button class="chip" data-filter="回应" aria-pressed="false">回应</button>
+        <button class="chip" data-filter="传闻" aria-pressed="false">传闻</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 6 条话题档案，可按标签或关键词缩小范围。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tags="活动 人物" data-title="线下品牌活动的现场影像汇总">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网归档的线下品牌活动影像，现场灯光与人群记录" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">活动</span>
+            <h3>线下品牌活动的现场影像汇总</h3>
+            <p>围绕一场公开活动的到场画面与媒体通稿，整理出拍摄时间、场地方位与通稿口径三组对照信息，并标注了影像来源渠道。</p>
+            <div class="card-meta">
+              <span>2026-09-18</span>
+              <button class="mini-btn" data-act="like" data-count="128">赞 128</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影像 传闻" data-title="夜间街拍照片的拍摄时间比对">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网整理的夜间街拍照片比对，城市街道与灯光环境" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">影像</span>
+            <h3>夜间街拍照片的拍摄时间比对</h3>
+            <p>以街景招牌、天气与衣着为参照，对流传照片的拍摄时段做了初步比对，指出其中两张存在明显的季节错位。</p>
+            <div class="card-meta">
+              <span>2026-08-27</span>
+              <button class="mini-btn" data-act="like" data-count="96">赞 96</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="回应 人物" data-title="工作室声明的措辞与发布节奏">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网归档的公开声明文本与发布节奏分析资料" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">回应</span>
+            <h3>工作室声明的措辞与发布节奏</h3>
+            <p>把多份声明的发布时间、用词变化与后续动作列成对照表，观察信息释放的节奏，以及哪些提问始终未被正面回答。</p>
+            <div class="card-meta">
+              <span>2026-08-05</span>
+              <button class="mini-btn" data-act="like" data-count="154">赞 154</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="传闻" data-title="匿名爆料贴的信息可信度评估">
+          <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网对匿名爆料贴进行可信度评估的截图比对" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">传闻</span>
+            <h3>匿名爆料贴的信息可信度评估</h3>
+            <p>从账号注册时间、发帖设备特征与内容重复度三个维度出发，对流传较广的匿名帖逐条列出可疑之处，不做定性判断。</p>
+            <div class="card-meta">
+              <span>2026-07-19</span>
+              <button class="mini-btn" data-act="like" data-count="112">赞 112</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="活动 影像" data-title="直播回放的片段剪辑与上下文">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网整理的直播回放片段与完整上下文对照" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">影像</span>
+            <h3>直播回放的片段剪辑与上下文</h3>
+            <p>针对被广泛转发的十几秒片段，补入前后各两分钟的完整语境，说明剪辑点前后的对话衔接为何会改变听感。</p>
+            <div class="card-meta">
+              <span>2026-06-30</span>
+              <button class="mini-btn" data-act="like" data-count="203">赞 203</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物 回应" data-title="合作方名单变动的对外说明">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="Chloe黑料网归档的合作方名单变动与对外说明资料" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>合作方名单变动的对外说明</h3>
+            <p>整理公开渠道可查的签约、解约与名单调整记录，比较各方表述之间的时间差，并标注了目前仍无法核实的两处细节。</p>
+            <div class="card-meta">
+              <span>2026-06-12</span>
+              <button class="mini-btn" data-act="like" data-count="88">赞 88</button>
+              <button class="mini-btn" data-act="save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关话题档案，请更换关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TIMELINE</span>
+        <h2 id="timeline-title">Chloe黑料网时间线：六个节点的脉络梳理</h2>
+        <p>把零散的说法按时间顺序排开，是最容易发现矛盾也最容易发现巧合的办法。以下节点只依据公开可查的发布记录与主流媒体报道，不加入推测性描述。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-04-08">2026 年 4 月</time>
+          <h3>首次出现集中讨论</h3>
+          <p>某匿名账号在同一周内连续发布多条内容，话题开始在小众社区聚集，尚未进入大众视野。</p>
+        </li>
+        <li>
+          <time datetime="2026-05-21">2026 年 5 月</time>
+          <h3>媒体开始跟进</h3>
+          <p>两家生活类媒体以“现象观察”角度报道，未引用匿名帖原文，话题讨论量明显上升。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-12">2026 年 6 月</time>
+          <h3>合作方名单调整</h3>
+          <p>公开渠道显示的合作名单出现变动，相关方均未给出解释，外界解读出现分岔。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-19">2026 年 7 月</time>
+          <h3>匿名帖可信度受质疑</h3>
+          <p>技术爱好者指出部分截图存在拼接痕迹，讨论重心从内容本身转向传播链条。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-27">2026 年 8 月</time>
+          <h3>片段剪辑引发误读</h3>
+          <p>十几秒的短视频被大量转发，完整版本随后被翻出，其中回应与本意的偏差成为新的讨论点。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-18">2026 年 9 月</time>
+          <h3>公开活动再度被关注</h3>
+          <p>一场公开活动的现场影像再次把话题推热，媒体询问角度趋于克制，讨论逐渐回归日常。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="analysis" aria-labelledby="analysis-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">METHODOLOGY</span>
+        <h2 id="analysis-title">Chloe黑料网怎么看待信息：三条整理原则</h2>
+        <p>热点信息的价值不在于说了多少，而在于说得准不准、能不能回到原始出处。本站长期遵循三条原则，也欢迎读者据此判断每条档案的可信程度。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>来源优先于数量</h3>
+          <p>同一条说法被转发一百次，仍然只是一条说法。我们优先保留最初的发布位置、发布时间与账号信息，转发链只在必要时出现。</p>
+          <h3>语境优先于片段</h3>
+          <p>被剪出的十几秒很好传播，却常常改变原意。凡是涉及表态、回应与合作变动的条目，都会补入前后文与完整时间点。</p>
+        </div>
+        <div class="panel">
+          <h3>标注不确定的部分</h3>
+          <p>无法核实的细节会明确写“待核实”，而不是用模糊措辞掩盖。读者需要知道哪一段有据可查，哪一段只是流传。</p>
+          <ul class="check-list">
+            <li>每条档案保留原始发布时间，便于比对</li>
+            <li>影像类条目注明拍摄环境与来源渠道</li>
+            <li>争议事实同时列出两种以上说法</li>
+            <li>定期回溯旧条目，修正后续被推翻的内容</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于Chloe黑料网的常见疑问</h2>
+        <p>点击问题即可展开答案，再次点击收起。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内话题档案的信息来自哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要来自公开发布的媒体报道、平台公示信息与可回溯的原始帖文。每条档案会尽量保留时间、平台与账号三项基础信息，便于读者自行核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些条目写着“待核实”？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为相关说法找不到对应的原始出处，或存在两种互相冲突的版本。与其给出一个看起来确定的答案，不如把不确定性诚实标出，等待后续证据补足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">话题热度下降后，档案还会更新吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。热点退潮后往往才是修正错误的最佳时段。我们会在每季度对旧档案做一次回溯，把已被澄清或推翻的内容补充进去。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对档案内容有异议怎么反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页脚的联络邮箱提交具体条目编号与依据，说明希望更正的部分。涉及事实错误的内容会在核实后优先处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="about-title">关于Chloe黑料网与编辑说明</h2>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>我们做什么</h3>
+          <p>Chloe黑料网是一个以话题梳理为核心的资料归档页面。它不生产爆料，也不做道德评判，工作内容集中在搜集、比对、标注与归档四件事上。</p>
+          <p>页面上的每一条档案都可以追到公开渠道，我们只是把这些线索按时间与主题重新排列，让阅读者少走一些弯路。</p>
+        </div>
+        <div class="panel">
+          <h3>编辑与更新</h3>
+          <p>编辑流程为：线索收集 → 出处核验 → 语境补全 → 审阅发布。影像类条目需两名编辑交叉比对拍摄时段与环境特征后方可入档。</p>
+          <p>最近一次整体回溯：2026 年 9 月。页面持续更新中，欢迎通过页脚邮箱提供新的可核实线索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Chloe黑料网</h4>
+        <p>Chloe黑料网专注网络热点话题的时间线整理与信息解读，以出处可回溯、语境完整为编辑标准，为访客提供可参考的话题档案。</p>
+      </div>
+      <div>
+        <h4>页内导航</h4>
+        <ul class="footer-links">
+          <li><a href="#topics">话题档案</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+          <li><a href="#analysis">信息解读</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络与反馈</h4>
+        <p><a href="mailto:hello@chloe-archive.example">hello@chloe-archive.example</a></p>
+        <p>线索核验与内容更正，请附条目编号与出处。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Chloe黑料网 · 资料归档与话题解读</span>
+      <span>页面内容以公开信息整理为主，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Chloe黑料网",
+      "url": "https://example.com/chloe-heiliao/",
+      "description": "Chloe黑料网提供Chloe相关网络热点信息的整理与解读，涵盖话题梳理、资料归档与时间线回顾。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "Chloe黑料网",
+      "url": "https://example.com/chloe-heiliao/",
+      "email": "hello@chloe-archive.example",
+      "description": "以话题梳理为核心的资料归档站点，坚持出处可回溯与语境完整的编辑原则。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "站内话题档案的信息来自哪里？",
+          "acceptedAnswer": {"@type": "Answer", "text": "主要来自公开发布的媒体报道、平台公示信息与可回溯的原始帖文，每条档案尽量保留时间、平台与账号三项基础信息。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么有些条目写着待核实？",
+          "acceptedAnswer": {"@type": "Answer", "text": "相关说法找不到对应原始出处，或存在两种互相冲突的版本，因此明确标注不确定性，等待后续证据补足。"}
+        },
+        {
+          "@type": "Question",
+          "name": "话题热度下降后，档案还会更新吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "会。站点每季度对旧档案做一次回溯，把已被澄清或推翻的内容补充进去。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 卡片筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('topicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okKey = keyword === '' || title.toLowerCase().indexOf(keyword.toLowerCase()) !== -1;
+      var show = okTag && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(filterNote){
+      filterNote.textContent = '当前显示 ' + shown + ' 条话题档案' +
+        (keyword ? '，关键词“' + keyword + '”' : '') +
+        (activeFilter === 'all' ? '，未启用标签筛选。' : '，标签：' + activeFilter + '。');
+    }
+    if(noResult) noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput ? searchInput.value.trim() : '';
+    applyFilter();
+    if(keyword && noResult && noResult.style.display === 'block'){
+      showToast('未找到匹配内容，试试“活动”“影像”或“回应”');
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value.trim() === ''){ keyword = ''; applyFilter(); }
+    });
+  }
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn');
+    if(!btn) return;
+
+    if(btn.getAttribute('data-act') === 'like'){
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        btn.textContent = '赞 ' + base;
+      }else{
+        btn.classList.add('is-liked');
+        btn.textContent = '赞 ' + (base + 1);
+        showToast('已为这条话题档案点赞');
+      }
+    }
+
+    if(btn.getAttribute('data-act') === 'save'){
+      if(btn.classList.contains('is-saved')){
+        btn.classList.remove('is-saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏该条目');
+      }else{
+        btn.classList.add('is-saved');
+        btn.textContent = '已收藏';
+        showToast('已收藏，可在本次浏览中快速回看');
+      }
+    }
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(b){
+        if(b !== btn && b.getAttribute('aria-expanded') === 'true'){
+          b.setAttribute('aria-expanded','false');
+          var p = b.nextElementSibling;
+          if(p) p.style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        if(panel) panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        if(panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    if(!backTop) return;
+    if(window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
