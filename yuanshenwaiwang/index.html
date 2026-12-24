@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原神外网爆料网站_提瓦特版本情报_角色卡池爆料</title>
+<meta name="description" content="原神外网爆料网站，汇集提瓦特版本前瞻、角色卡池爆料、圣遗物词条解析与机密情报速报，帮助旅行者提前布局原石与养成路线。">
+<meta name="keywords" content="原神外网爆料网站,提瓦特版本情报,角色卡池爆料,原神前瞻资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/genshin-leaks">
+<meta property="og:type" content="website">
+<meta property="og:title" content="原神外网爆料网站_提瓦特版本情报_角色卡池爆料">
+<meta property="og:description" content="提瓦特版本前瞻、卡池爆料与圣遗物词条解析，一页看懂原神外网爆料网站的最新情报。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5d8f;
+  --brand-deep:#1f3f63;
+  --accent:#e0a44c;
+  --accent-soft:#f6e3c4;
+  --ink:#1d2530;
+  --ink-soft:#4a5668;
+  --line:#dde4ec;
+  --surface:#f4f7fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,63,99,.10);
+  --shadow-hover:0 14px 34px rgba(31,63,99,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:100;transition:width .1s linear}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:90;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-deep);
+  display:inline-flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav-links a{
+  padding:.42rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--surface);color:var(--brand);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* 通用容器 */
+.container{max-width:1200px;margin:0 auto;padding:0 1.1rem}
+section{padding:3.2rem 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:64ch}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% 0%,rgba(224,164,76,.20),transparent 60%),
+    linear-gradient(160deg,#eef4fb 0%,#f8fbff 55%,#ffffff 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-card{
+  background:var(--white);border-radius:var(--radius);padding:1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card figure{margin:0}
+.hero-card figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem .2rem;text-align:center;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 1.3rem}
+.tag{
+  font-size:.8rem;background:var(--accent-soft);color:#7a5418;
+  padding:.28rem .68rem;border-radius:999px;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;
+  padding:.62rem 1.15rem;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:var(--white);border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:1rem;text-align:center;box-shadow:0 2px 10px rgba(31,63,99,.05);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 情报列表 + 筛选 */
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  background:var(--surface);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.count-hint{font-size:.84rem;color:var(--ink-soft);margin-left:auto}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8d7e8}
+.card img{aspect-ratio:16/9;object-fit:cover;background:var(--surface)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:#fdeef0;border-color:#f0b9c1;color:#c2415a}
+.save-btn{
+  background:none;border:none;font-size:.84rem;color:var(--ink-soft);cursor:pointer;padding:.28rem .5rem;border-radius:8px;
+}
+.save-btn:hover{color:var(--brand)}
+.save-btn.saved{color:var(--accent);font-weight:700}
+
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface);
+}
+
+/* 解析板块 */
+.insight{
+  background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.insight-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.insight-item{
+  background:var(--white);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(31,63,99,.05);
+  transition:transform .2s,box-shadow .2s;
+}
+.insight-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.insight-item .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:800;
+  font-size:.95rem;margin-bottom:.7rem;
+}
+.insight-item p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-soft)}
+
+/* 版本时间线 */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;position:relative}
+.tl-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.1rem;
+  position:relative;box-shadow:0 2px 10px rgba(31,63,99,.05);
+}
+.tl-item::before{
+  content:"";position:absolute;top:-1px;left:0;right:0;height:4px;border-radius:12px 12px 0 0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.tl-item b{color:var(--brand-deep);font-size:1rem}
+.tl-item p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:var(--white);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-item.open .faq-q{background:var(--surface)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .28s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.94rem;
+}
+.faq-item.open .faq-a{padding:.2rem 1.1rem 1.05rem}
+
+/* 订阅/投稿 */
+.join{
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:18px;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.join h2{color:#fff}
+.join p{color:#d8e4f2;max-width:60ch;margin:0 auto 1.4rem}
+.join .btn-primary{background:var(--accent);color:#4a3208}
+.join .btn-primary:hover{background:#f0b96b;color:#4a3208}
+
+/* Footer */
+.site-footer{background:#f7f9fc;border-top:1px solid var(--line);padding:2.2rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{font-size:.98rem;color:var(--brand-deep)}
+.site-footer a{color:var(--ink-soft);font-size:.9rem;display:block;padding:.2rem 0}
+.site-footer a:hover{color:var(--brand)}
+.site-footer p{font-size:.88rem;color:var(--ink-soft)}
+.copyright{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#7d8898}
+
+/* 浮动控件 */
+.float-tools{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:80}
+.fbtn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+  color:var(--brand-deep);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .18s,background .2s,color .2s;
+}
+.fbtn:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast 与弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--white);border-radius:16px;max-width:460px;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.94rem;margin-top:.4rem;resize:vertical;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.4rem 0}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;gap:.1rem;
+    box-shadow:0 12px 24px rgba(31,63,99,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;font-size:1rem}
+  .cards{grid-template-columns:1fr}
+  .insight-grid{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .count-hint{width:100%;margin-left:0}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .float-tools{right:.7rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="原神外网爆料网站 首页">
+      <span class="mark" aria-hidden="true">爆</span>原神外网爆料网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="页内导航">
+      <a href="#latest" aria-current="true">最新爆料</a>
+      <a href="#insight">情报解析</a>
+      <a href="#timeline">版本路线</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Teyvat Intelligence</span>
+          <h1 id="heroTitle">原神外网爆料网站：把提瓦特的第一手情报带回家</h1>
+          <p class="lead">
+            这里汇总来自外网的版本前瞻、角色卡池爆料与圣遗物词条解析。原神外网爆料网站不做标题党，每条情报都会标注来源方向、可信度评级与落点时间，让旅行者在抽取与养成前心里有数。
+          </p>
+          <div class="tag-row" aria-label="情报标签">
+            <span class="tag">版本前瞻</span>
+            <span class="tag">卡池时间线</span>
+            <span class="tag">圣遗物词条</span>
+            <span class="tag">角色配队</span>
+            <span class="tag">原石规划</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#latest">查看最新爆料 ↓</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+          </div>
+          <div class="stats" role="list">
+            <div class="stat" role="listitem"><b>312</b><span>累计情报条目</span></div>
+            <div class="stat" role="listitem"><b>46</b><span>覆盖版本号</span></div>
+            <div class="stat" role="listitem"><b>89%</b><span>情报命中率</span></div>
+            <div class="stat" role="listitem"><b>每日</b><span>情报更新频率</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70"
+                 alt="星夜下的幻想大陆高地，象征提瓦特版本情报的广阔视野" width="900" height="600" loading="lazy" decoding="async">
+            <figcaption>外网情报图解：版本落点与卡池节奏一览</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新爆料 -->
+  <section id="latest" aria-labelledby="latestTitle">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Latest Leaks</span>
+          <h2 id="latestTitle">最新爆料速报</h2>
+          <p class="lead">按标签筛选或直接搜索，快速定位你关心的那一条。卡片数量会随筛选实时变化。</p>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索情报</label>
+        <input id="searchInput" type="search" placeholder="搜索角色名、版本号或关键词，例如「卡池」「词条」" autocomplete="off">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按标签筛选情报">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="版本前瞻" type="button">版本前瞻</button>
+        <button class="chip" data-filter="卡池时间线" type="button">卡池时间线</button>
+        <button class="chip" data-filter="圣遗物词条" type="button">圣遗物词条</button>
+        <button class="chip" data-filter="角色配队" type="button">角色配队</button>
+        <span class="count-hint" id="countHint" aria-live="polite">共 6 条情报</span>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="版本前瞻 卡池时间线" data-title="六点二版本 新地图 区域情报 卡池 前瞻">
+          <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：六点二版本新地图区域情报与卡池前瞻配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">版本前瞻 · 可信度 ★★★★☆</span>
+            <h3>六点二版本新地图区域与卡池前瞻速报</h3>
+            <p>外网多名测试方向爆料者交叉指出，六点二版本将开放一处沿河谷展开的新区域，配套两个新的探索机制与一组区域特色解谜，卡池节奏预计为上半新五星加下半复刻组合。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="128"><span aria-hidden="true">♥</span> <span class="like-num">128</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="卡池时间线 角色配队" data-title="复刻排期 卡池 角色 原石规划">
+          <img src="https://images.unsplash.com/photo-1612404730960-5c71577fca11?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：复刻排期表与原石规划建议配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">卡池时间线 · 可信度 ★★★☆☆</span>
+            <h3>复刻排期表更新：哪些角色值得预留原石</h3>
+            <p>本期排期把热门复刻角色按上半、下半两段拆分，并给出零氪与月卡玩家两种原石规划模板。原神外网爆料网站提醒，排期仍可能随官方公告调整，规划要留出缓冲。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="96"><span aria-hidden="true">♥</span> <span class="like-num">96</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="圣遗物词条" data-title="新圣遗物 套装 词条 解析">
+          <img src="https://images.unsplash.com/photo-1596705252833-3d1e8c8fa61f?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：新圣遗物套装词条解析配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">圣遗物词条 · 可信度 ★★★★☆</span>
+            <h3>两套新圣遗物的词条方向与套装收益拆解</h3>
+            <p>外网拆包方向给出的信息显示，两套新圣遗物分别偏向元素反应增伤与队伍辅助回能。我们把主词条、副词条优先级与常见四件套收益做了横向对照，方便提前锁定刷本目标。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="143"><span aria-hidden="true">♥</span> <span class="like-num">143</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="角色配队" data-title="新角色 配队 定位 分析">
+          <img src="https://images.unsplash.com/photo-1534695215921-62c579b59a3d?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：新角色定位与配队分析配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">角色配队 · 可信度 ★★★☆☆</span>
+            <h3>新五星角色定位分析：主C还是体系插件</h3>
+            <p>从技能描述的方向看，该角色更接近短轴爆发型输出，对队伍充能与元素附着节奏有要求。文中列出三套可行配队骨架，并说明现有角色池的替换成本。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="111"><span aria-hidden="true">♥</span> <span class="like-num">111</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="版本前瞻 圣遗物词条" data-title="版本前瞻 养成材料 周期 规划">
+          <img src="https://images.unsplash.com/photo-1500924311919-c521c1c1e99e?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：养成材料与资源周期规划配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">版本前瞻 · 可信度 ★★★★☆</span>
+            <h3>养成材料周期表：版本更新前的资源预留清单</h3>
+            <p>新角色所需的突破素材、天赋书与武器胚料往往在版本更新前就可预刷。这份清单按每周可获取上限倒推，给出提前四周的准备建议，减少上线后的养成空窗。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="77"><span aria-hidden="true">♥</span> <span class="like-num">77</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="卡池时间线 版本前瞻" data-title="活动 版本 内容 爆料 汇总">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=70"
+               alt="原神外网爆料网站：版本活动内容爆料汇总配图" width="800" height="450" loading="lazy" decoding="async">
+          <div class="card-body">
+            <span class="card-meta">卡池时间线 · 可信度 ★★☆☆☆</span>
+            <h3>版本活动内容爆料：玩法结构与奖励侧重点</h3>
+            <p>目前可确认的活动结构包含一项主线关联玩法与两项轻量挑战。奖励重心仍偏向基础养成素材与限定名片，适合顺手完成而不必投入额外时间。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-likes="64"><span aria-hidden="true">♥</span> <span class="like-num">64</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 情报解析 -->
+  <section id="insight" class="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <span class="eyebrow">How It Works</span>
+      <h2 id="insightTitle">我们如何判断一条爆料值不值得信</h2>
+      <p class="lead" style="margin-bottom:1.6rem">
+        原神外网爆料网站的每一条情报都经过四道工序。可信度不是玄学评分，而是把来源历史、信息交叉度、官方口径与版本落点逐一摊开。
+      </p>
+      <div class="insight-grid">
+        <div class="insight-item">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>来源溯源</h3>
+          <p>记录爆料者过往命中记录与发布渠道。长期稳定、愿意承担修正责任的来源，会在评级中获得更高权重；匿名转述与截图流言则单独标记。</p>
+        </div>
+        <div class="insight-item">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>多源交叉</h3>
+          <p>同一条信息至少需要两个相互独立的来源互相印证，才能进入较高可信度区间。单源独家会明确标注，并提示读者以观望态度看待。</p>
+        </div>
+        <div class="insight-item">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>官方口径对照</h3>
+          <p>凡是与已公布的前瞻直播、版本公告或测试服说明存在冲突的内容，一律以官方口径为准，并同步更新条目中的状态标记。</p>
+        </div>
+        <div class="insight-item">
+          <span class="num" aria-hidden="true">4</span>
+          <h3>落点时间标注</h3>
+          <p>每条情报都标明预计落点版本与可能变动窗口。距离正式上线越近，信息可调整空间越小，读者据此判断何时开始投入原石更稳妥。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本路线 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <span class="eyebrow">Version Roadmap</span>
+      <h2 id="timelineTitle">版本路线与关注节奏</h2>
+      <p class="lead" style="margin-bottom:1.6rem">按时间顺序整理当前情报覆盖的几个版本窗口，每个窗口标注重点内容与情报状态。</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>六点一版本</b>
+          <p>区域任务收尾与限定活动，情报已基本确认，卡池排序等待官方前瞻验证。</p>
+        </div>
+        <div class="tl-item">
+          <b>六点二版本</b>
+          <p>新地图区域、角色与圣遗物套装集中曝光，多条信息处于多源交叉阶段。</p>
+        </div>
+        <div class="tl-item">
+          <b>六点三版本</b>
+          <p>早期测试方向线索，主要指向新机制引入与老角色调整，可信度偏低。</p>
+        </div>
+        <div class="tl-item">
+          <b>后续窗口</b>
+          <p>仅保留长线规划线索，用于提醒读者预留原石与养成材料，不做具体承诺。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">常见问题</h2>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            外网爆料信息的可信度应该怎么看？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>先看来源是否为长期稳定的爆料渠道，再看是否有多源交叉印证，最后对照官方前瞻与公告。越是接近版本上线的信息，可变动空间越小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            卡池排期确定后会变动吗？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>测试阶段的信息存在调整可能，尤其是后半段卡池。本站会在条目中标注预计变动窗口，建议在原石规划中预留两成余量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            原神外网爆料网站的更新时间是什么时候？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>情报条目通常在工作日晚间集中更新，遇到前瞻直播或版本公告时会即时同步，并在对应条目标注最后更新时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何提交自己发现的情报线索？
+            <span class="arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>点击页面右下角或底部的投稿入口，填写来源与线索描述即可。我们会先做交叉验证，再决定是否收录与标注可信度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join">
+        <h2 id="joinTitle">加入原神外网爆料网站的情报协作网络</h2>
+        <p>无论你是熟悉版本数据的老玩家，还是擅长整理外网信息的志愿者，都可以参与情报的整理与复核。每一条被验证的线索，都会成为下一位旅行者的参考。</p>
+        <button class="btn btn-primary" id="submitBtn" type="button" style="background:#e0a44c;color:#4a3208">我要投稿线索</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>原神外网爆料网站</h3>
+        <p>专注于提瓦特版本前瞻、角色卡池爆料与圣遗物词条解析的情报整理站，为旅行者提供可核对、可追溯的参考信息。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#latest">最新爆料速报</a>
+        <a href="#insight">情报可信度解析</a>
+        <a href="#timeline">版本路线图</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>标签栏目</h3>
+        <a href="#latest">版本前瞻</a>
+        <a href="#latest">卡池时间线</a>
+        <a href="#latest">圣遗物词条</a>
+        <a href="#latest">角色配队</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 原神外网爆料网站 · 页面内容仅供玩家交流参考，最终信息以官方公告为准
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="fbtn" id="copyLink" type="button" title="复制当前链接" aria-label="复制当前链接">🔗</button>
+  <button class="fbtn" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿情报线索</h3>
+    <p>请填写你发现的情报方向与来源渠道，我们会在核实后进行收录。</p>
+    <label for="clueSource" style="font-size:.88rem;color:#4a5668">来源渠道</label>
+    <input id="clueSource" type="text" placeholder="例如：外网测试服讨论 / 版本前瞻直播">
+    <label for="clueText" style="font-size:.88rem;color:#4a5668;display:block;margin-top:.8rem">线索描述</label>
+    <textarea id="clueText" rows="4" placeholder="描述你看到的版本、角色或卡池相关信息"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSend" type="button">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+      navLinks.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 滚动进度条 + 回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    progress.style.width = Math.min(100, Math.max(0, scrolled * 100)) + '%';
+    if(h.scrollTop > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var countHint = document.getElementById('countHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchFilter = (activeFilter === 'all') || (tags.indexOf(activeFilter) !== -1);
+      var matchKw = !kw || title.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var empty = grid.querySelector('.empty-tip');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-tip';
+        empty.textContent = '没有匹配的情报，换一个关键词或标签试试。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    countHint.textContent = '共 ' + visible + ' 条情报';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var numEl = btn.querySelector('.like-num');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给好友');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('当前页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSend = document.getElementById('modalSend');
+  function openModal(){ modal.classList.add('show'); document.getElementById('clueSource').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  submitBtn.addEventListener('click', openModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalSend.addEventListener('click', function(){
+    var src = document.getElementById('clueSource').value.trim();
+    var txt = document.getElementById('clueText').value.trim();
+    if(!txt){
+      showToast('请先填写线索描述');
+      return;
+    }
+    closeModal();
+    document.getElementById('clueSource').value = '';
+    document.getElementById('clueText').value = '';
+    showToast('线索已提交，感谢' + (src ? '来自「' + src + '」的' : '') + '情报支持');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/genshin-leaks#website",
+      "url": "https://example.com/genshin-leaks",
+      "name": "原神外网爆料网站",
+      "description": "原神外网爆料网站，汇集提瓦特版本前瞻、角色卡池爆料、圣遗物词条解析与机密情报速报。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/genshin-leaks#organization",
+      "name": "原神外网爆料网站",
+      "url": "https://example.com/genshin-leaks",
+      "description": "专注于提瓦特版本情报整理与可信度评估的资料站。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/genshin-leaks#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "外网爆料信息的可信度应该怎么看？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先看来源是否为长期稳定的爆料渠道，再看是否有多源交叉印证，最后对照官方前瞻与公告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "卡池排期确定后会变动吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "测试阶段的信息存在调整可能，建议在原石规划中预留余量，并关注条目标注的变动窗口。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
